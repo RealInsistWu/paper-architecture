@@ -1,0 +1,6 @@
+interface:
+  display_name: "Paper Architecture · 理论算法论文结构"
+  short_description: "从主定理倒推章节，理清算法与证明顺序，按总分结构组织全文及各节"
+  default_prompt: "用 $paper-architecture 阅读当前理论算法论文，按主定理和证明依赖给出两级大纲、技术节开头和原稿迁移方案，先不修改论文。"
+policy:
+  allow_implicit_invocation: true
